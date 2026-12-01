@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: CallThemIncs
+## Notes: Minimalist battleground incoming callout bar (Arathi Basin & Darkspear Islands)
+## Author: CallThemIncs
+## Version: 1.0.0
+## SavedVariables: CallThemIncsDB
+
+Database.lua
+Core.lua
+UI.lua
